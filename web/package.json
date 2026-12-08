@@ -24,7 +24,7 @@
     "@radix-ui/react-dialog": "^1.3.2",
     "@radix-ui/react-popover": "^1.3.2",
     "@radix-ui/react-tooltip": "^1.4.2",
-    "@tanstack/react-query": "^5.108.4",
+    "@tanstack/react-query": "^5.108.5",
     "@tanstack/react-table": "^8.21.3",
     "@tanstack/react-virtual": "^3.14.19",
     "clsx": "^2.1.1",
