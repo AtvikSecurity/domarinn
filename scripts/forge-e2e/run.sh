@@ -28,7 +28,7 @@ WORK_ROOT="${HERE}/.work"
 # Node image: Debian bookworm with bash, curl, git and python3, which is what
 # the action and the fixture suite's exec provider need, and nothing added.
 # renovate: datasource=docker depName=docker.io/library/node
-JOB_IMAGE_TAG="24-bookworm"
+JOB_IMAGE_TAG="26-bookworm"
 JOB_IMAGE="docker.io/library/node:${JOB_IMAGE_TAG}"
 
 log() { printf '\n==> %s\n' "$*" >&2; }
