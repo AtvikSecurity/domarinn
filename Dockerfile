@@ -28,7 +28,7 @@
 # Stage 1: build the web UI. Vite emits static assets into web/dist, which the
 # server crate embeds into the binary via rust-embed in the builder stage.
 # ---------------------------------------------------------------------------
-FROM node:24-alpine AS web
+FROM node:26-alpine AS web
 WORKDIR /app
 
 # corepack ships pnpm with the node image; enable it and pin via packageManager.
