@@ -106,7 +106,7 @@ importers:
         specifier: ^17.15.0
         version: 17.15.0
       jsdom:
-        specifier: ^31.1.0
+        specifier: ^31.2.0
         version: 31.2.0
       tailwindcss:
         specifier: ^4.3.5
