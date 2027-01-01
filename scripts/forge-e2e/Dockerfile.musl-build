@@ -8,7 +8,7 @@
 # musl-tools and runs `mise run musl-build` instead. Output-only:
 #   docker buildx build -f scripts/forge-e2e/Dockerfile.musl-build \
 #     --output type=local,dest=<dir> .
-FROM docker.io/library/rust:1.100.1-alpine3.24@sha256:18f976945a72e7862f00f6aa3b3c96e4abb0db4316dbb098498b0eb1b936c915 AS build
+FROM docker.io/library/rust:1.101.0-alpine3.24@sha256:35e1d77c3d3b5ba76e45a220f399bb331f6fdec5542b902bbbf76f4cd5c925ac AS build
 RUN apk add --no-cache musl-dev gcc make perl
 WORKDIR /src
 COPY Cargo.toml Cargo.lock ./
