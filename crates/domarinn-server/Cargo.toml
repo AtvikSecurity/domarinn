@@ -59,7 +59,7 @@ rust-embed = "8"
 mime_guess = "2"
 openidconnect = { version = "4", default-features = false }
 reqwest = { version = "0.13", default-features = false, features = ["json", "rustls", "gzip"] }
-samael = { version = "0.0.22", features = ["xmlsec"], optional = true }
+samael = { version = "0.1.0", features = ["xmlsec"], optional = true }
 # Not optional: the MCP transport decodes the `=?base64?...?=` sentinel
 # encoding on `Mcp-Name` in every build, not just SAML ones. Costs nothing —
 # domarinn-core already depends on base64 unconditionally.
